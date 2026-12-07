@@ -1,3 +1,5 @@
+> **Este repositorio ya no se mantiene.** La versión actual, con CI, demo y documentación, está en **[NailSoftMejorado](https://github.com/FrankPater15/NailSoftMejorado)**.
+
 # NailSoft — Sistema de gestión para el Spa "S&B"
 
 NailSoft es un sistema web y móvil para gestionar un spa de diseño de uñas: agendamiento de citas con varios servicios, registro de ventas, compras de insumos y reportes, con permisos dinámicos por rol.
